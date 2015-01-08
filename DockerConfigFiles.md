@@ -60,6 +60,7 @@ state = "running"
 
 #### Example \[\[image\]\]
 ```toml
+[[image]]
 name = "ubuntu:latest"
 state = "present"
 ```
