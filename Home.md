@@ -2,7 +2,7 @@
 
 ## Config
 
-  * [[Main config|StackerConfig]]
+  * [[Main config|Stacker-Config]]
   * [[Container / Image / repository config|Docker-Config]]
 
 ## Modules
